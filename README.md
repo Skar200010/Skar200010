@@ -1,3 +1,4 @@
+<!-- Sohan Khedekar — GitHub Profile README (auto-updated daily via GitHub Actions) -->
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Sohan Khedekar — Full Stack Developer in Mumbai, India" />
 </div>
