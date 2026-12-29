@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Sohan Khedekar — Full Stack Developer based in Mumbai, India. Open to Full-Stack and Mobile roles.">
+  <title>Sohan Khedekar — Full Stack Developer</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e0d0b" />
+      <stop offset="0.55" stop-color="#16130d" />
+      <stop offset="1" stop-color="#0d131b" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fbbf24" opacity="0.09" />
+    </pattern>
+
+    <radialGradient id="amberGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bulbBloom" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fef3c7" stop-opacity="0.9" />
+      <stop offset="0.35" stop-color="#fbbf24" stop-opacity="0.38" />
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="coneGrad" x1="0" y1="104" x2="0" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.24" />
+      <stop offset="0.55" stop-color="#f59e0b" stop-opacity="0.09" />
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="shineBand" x1="0" y1="0" x2="110" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#fff7d6" stop-opacity="0.95" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="44" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.7" />
+      <stop offset="0.6" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="nameClip">
+      <text x="42" y="110" font-family="'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="49" font-weight="800" letter-spacing="-0.8">Sohan Khedekar</text>
+    </clipPath>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="230" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+    .orb-a { animation: driftA 12s ease-in-out infinite; }
+    .orb-b { animation: driftB 14s ease-in-out infinite; }
+
+    .lamp-swing {
+      transform-box: view-box;
+      transform-origin: 735px 10px;
+      animation: swing 6s ease-in-out infinite;
+    }
+    .cord-swing {
+      transform-box: view-box;
+      transform-origin: 760px 92px;
+      animation: swingCord 6s ease-in-out -0.65s infinite;
+    }
+    .bulb-pulse { animation: breathe 3.4s ease-in-out infinite; }
+
+    .shine-bar { animation: shine 6.5s ease-in-out infinite; }
+
+    .runner { animation: runPulse 4.5s linear infinite; }
+
+    .code-1 { animation: floatY 4s ease-in-out infinite; }
+    .code-2 { animation: floatY 4.8s ease-in-out -1.4s infinite; }
+    .code-3 { animation: floatY 4.4s ease-in-out -2.3s infinite; }
+
+    .spark-1 { animation: sparkRise 4.2s ease-in-out infinite; }
+    .spark-2 { animation: sparkRise 4.2s ease-in-out -1.4s infinite; }
+    .spark-3 { animation: sparkRise 4.2s ease-in-out -2.8s infinite; }
+
+    .status-dot { animation: statusPulse 2.2s ease-in-out infinite; }
+
+    @keyframes driftA {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(70px, 22px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-60px, -24px); }
+    }
+    @keyframes swing {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+    @keyframes swingCord {
+      0%, 100% { transform: rotate(-5deg); }
+      50% { transform: rotate(5deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @keyframes shine {
+      0%, 52% { transform: translateX(-220px); }
+      86%, 100% { transform: translateX(640px); }
+    }
+    @keyframes runPulse {
+      0% { transform: translateX(0); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateX(495px); opacity: 0; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); opacity: 0.85; }
+      50% { transform: translateY(-7px); opacity: 1; }
+    }
+    @keyframes sparkRise {
+      0% { transform: translateY(22px); opacity: 0; }
+      35% { opacity: 0.85; }
+      100% { transform: translateY(-36px); opacity: 0; }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .shine-bar, .runner, .spark-1, .spark-2, .spark-3 { display: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="230" fill="url(#bgGrad)" />
+    <rect width="900" height="230" fill="url(#dotGrid)" />
+
+    <circle class="orb-a" cx="170" cy="36" r="210" fill="url(#amberGlow)" />
+    <circle class="orb-b" cx="830" cy="210" r="220" fill="url(#cyanGlow)" />
+
+    <!-- Light cone glow -->
+    <g class="bulb-pulse">
+      <polygon points="698,104 772,104 868,226 602,226" fill="url(#coneGrad)" />
+      <polygon points="712,104 758,104 812,226 658,226" fill="url(#coneGrad)" opacity="0.65" />
+    </g>
+
+    <!-- Status pill -->
+    <rect x="44" y="26" width="276" height="28" rx="14" fill="#1e1a12" stroke="#3c3321" />
+    <circle class="status-dot" cx="62" cy="40" r="4" fill="#34d399" />
+    <text x="74" y="44.5" class="mono" font-size="11.5" fill="#d6d3d1">Open to Full-Stack &amp; Mobile Roles</text>
+
+    <!-- Name with metallic shine sweep -->
+    <text x="42" y="110" class="sans" font-size="49" font-weight="800" letter-spacing="-0.8" fill="#f7f3eb">Sohan Khedekar</text>
+    <g clip-path="url(#nameClip)">
+      <g transform="skewX(-22)">
+        <rect class="shine-bar" x="40" y="50" width="110" height="80" fill="url(#shineBand)" />
+      </g>
+    </g>
+
+    <!-- Role + location -->
+    <text x="44" y="142" class="sans" font-size="21" font-weight="600">
+      <tspan fill="#fbbf24">Full Stack Developer</tspan>
+      <tspan fill="#b8b0a2" font-size="18" font-weight="400">  ·  Mumbai, India</tspan>
+    </text>
+
+    <!-- Stack tagline -->
+    <text x="44" y="171" class="mono" font-size="13" fill="#d6d3d1">MERN  ·  Next.js  ·  Flutter  ·  AWS  ·  Automation</text>
+    <text x="44" y="192" class="mono" font-size="12" fill="#8a8175">Senior Full Stack Dev @ Being Sevak  ·  3+ yrs production</text>
+
+    <!-- Circuit accent line -->
+    <line x1="44" y1="210" x2="560" y2="210" stroke="url(#accentLine)" stroke-width="1.5" />
+    <circle cx="44" cy="210" r="3" fill="#fbbf24" opacity="0.8" />
+    <circle class="runner" cx="44" cy="210" r="3" fill="#fde68a" />
+
+    <!-- Hanging lamp (signature of the interactive room portfolio) -->
+    <g class="lamp-swing">
+      <rect x="722" y="4" width="26" height="8" rx="3" fill="#44403c" />
+      <line x1="735" y1="12" x2="735" y2="66" stroke="#78716c" stroke-width="2.5" />
+
+      <!-- Pull cord with delayed swing -->
+      <g class="cord-swing">
+        <line x1="760" y1="92" x2="760" y2="150" stroke="#a8a29e" stroke-width="1.6" />
+        <circle cx="760" cy="155" r="5" fill="#d6d3d1" />
+        <circle cx="760" cy="155" r="2" fill="#78716c" />
+      </g>
+
+      <!-- Shade -->
+      <path d="M713 66 H757 L778 100 H692 Z" fill="#292524" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round" />
+      <line x1="716" y1="69" x2="754" y2="69" stroke="#78716c" stroke-width="1" opacity="0.7" />
+      <rect x="690" y="98" width="90" height="7" rx="3.5" fill="#44403c" stroke="#57534e" stroke-width="1" />
+      <rect x="695" y="103" width="80" height="3" rx="1.5" fill="#fde68a" />
+      <ellipse cx="735" cy="106" rx="13" ry="5.5" fill="#fffbeb" />
+      <circle class="bulb-pulse" cx="735" cy="108" r="36" fill="url(#bulbBloom)" />
+    </g>
+
+    <!-- Floating code glyphs in the lamp light -->
+    <text x="735" y="174" text-anchor="middle" class="mono code-1" font-size="30" font-weight="700" fill="#fbbf24">&lt;/&gt;</text>
+    <text x="676" y="196" text-anchor="middle" class="mono code-2" font-size="15" font-weight="600" fill="#38bdf8">{ }</text>
+    <text x="795" y="193" text-anchor="middle" class="mono code-3" font-size="16" font-weight="600" fill="#c084fc">=&gt;</text>
+
+    <!-- Dust sparks rising in light -->
+    <circle class="spark-1" cx="712" cy="206" r="1.8" fill="#fde68a" />
+    <circle class="spark-2" cx="752" cy="212" r="1.5" fill="#fde68a" />
+    <circle class="spark-3" cx="730" cy="200" r="1.4" fill="#fde68a" />
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="228.5" rx="18" fill="none" stroke="#2b261d" stroke-width="1.5" />
+</svg>

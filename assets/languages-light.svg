@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 138" width="900" height="138" role="img" aria-label="Top languages: JavaScript 47.1%, TypeScript 32.6%, HTML 8.0%, CSS 6.6%, Dart 2.7%, PLpgSQL 1.4%, Other 1.6%">
+  <title>Most Used Languages</title>
+  <style>
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    .rise { opacity: 1; animation: rise 0.8s cubic-bezier(.2,.8,.2,1) both; }
+    .grow-bar { transform-origin: 0px 0px; animation: growBar 1.2s cubic-bezier(.2,.8,.2,1) both; }
+    .wk { animation: cellIn 0.55s ease-out both; }
+    .seg { animation: segIn 0.7s cubic-bezier(.2,.8,.2,1) both; }
+    .legend-item { animation: segIn 0.7s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes cellIn { from { opacity: 0.15; } to { opacity: 1; } }
+    @keyframes segIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .grow-bar, .wk, .seg, .legend-item { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="136.5" rx="14" fill="#ffffff" stroke="#e3dfd6" stroke-width="1.5" />
+  <text x="24" y="27" class="sans" font-size="14" font-weight="700" fill="#1f2328">Most used languages</text>
+  <text x="876" y="27" text-anchor="end" class="mono" font-size="11" fill="#7a7367">non-fork public repositories</text>
+  <g class="seg" style="animation-delay:0.1s"><rect x="24.00" y="44" width="399.97" height="14" rx="3" fill="#fbbf24" /></g><g class="seg" style="animation-delay:0.18s"><rect x="425.47" y="44" width="275.85" height="14" rx="3" fill="#38bdf8" /></g><g class="seg" style="animation-delay:0.26s"><rect x="702.82" y="44" width="66.92" height="14" rx="3" fill="#f97316" /></g><g class="seg" style="animation-delay:0.33999999999999997s"><rect x="771.24" y="44" width="54.68" height="14" rx="3" fill="#a78bfa" /></g><g class="seg" style="animation-delay:0.42000000000000004s"><rect x="827.42" y="44" width="21.43" height="14" rx="3" fill="#2dd4bf" /></g><g class="seg" style="animation-delay:0.5s"><rect x="850.35" y="44" width="10.21" height="14" rx="3" fill="#34d399" /></g><g class="seg" style="animation-delay:0.58s"><rect x="862.06" y="44" width="12.44" height="14" rx="3" fill="#9ca3af" /></g>
+  
+      <g class="legend-item" style="animation-delay:0.35s">
+        <circle cx="30" cy="90" r="5" fill="#fbbf24" />
+        <text x="41" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">JavaScript</text>
+        <text x="30" y="116" class="mono" font-size="11.5" fill="#7a7367">47.1%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.43s">
+        <circle cx="151.71428571428572" cy="90" r="5" fill="#38bdf8" />
+        <text x="162.71428571428572" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">TypeScript</text>
+        <text x="151.71428571428572" y="116" class="mono" font-size="11.5" fill="#7a7367">32.6%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.51s">
+        <circle cx="273.42857142857144" cy="90" r="5" fill="#f97316" />
+        <text x="284.42857142857144" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">HTML</text>
+        <text x="273.42857142857144" y="116" class="mono" font-size="11.5" fill="#7a7367">8.0%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.59s">
+        <circle cx="395.1428571428571" cy="90" r="5" fill="#a78bfa" />
+        <text x="406.1428571428571" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">CSS</text>
+        <text x="395.1428571428571" y="116" class="mono" font-size="11.5" fill="#7a7367">6.6%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.6699999999999999s">
+        <circle cx="516.8571428571429" cy="90" r="5" fill="#2dd4bf" />
+        <text x="527.8571428571429" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">Dart</text>
+        <text x="516.8571428571429" y="116" class="mono" font-size="11.5" fill="#7a7367">2.7%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.75s">
+        <circle cx="638.5714285714286" cy="90" r="5" fill="#34d399" />
+        <text x="649.5714285714286" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">PLpgSQL</text>
+        <text x="638.5714285714286" y="116" class="mono" font-size="11.5" fill="#7a7367">1.4%</text>
+      </g>
+      <g class="legend-item" style="animation-delay:0.83s">
+        <circle cx="760.2857142857142" cy="90" r="5" fill="#9ca3af" />
+        <text x="771.2857142857142" y="94.5" class="sans" font-size="13" font-weight="600" fill="#1f2328">Other</text>
+        <text x="760.2857142857142" y="116" class="mono" font-size="11.5" fill="#7a7367">1.6%</text>
+      </g>
+</svg>

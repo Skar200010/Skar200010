@@ -1,0 +1,44 @@
+name: Update Profile Animations
+
+on:
+  schedule:
+    # Runs daily at 00:17 UTC (05:47 IST)
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate stat cards & snake SVGs from live GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate.mjs
+
+      - name: Commit refreshed SVGs to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-dark.svg assets/activity-light.svg assets/languages-dark.svg assets/languages-light.svg assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Profile assets are already up to date."
+          else
+            git commit -m "chore: refresh profile cards and snake [skip ci]"
+            git push origin HEAD:main
+          fi

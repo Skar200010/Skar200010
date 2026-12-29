@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 312" width="900" height="312" role="img" aria-label="Code and tech stack overview: Sohan Khedekar's developer config and core skills.">
+  <title>Developer Console — sohan.config.js</title>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="900" y2="312" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e0d0b" />
+      <stop offset="1" stop-color="#131210" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="330" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f59e0b" />
+      <stop offset="0.55" stop-color="#fbbf24" />
+      <stop offset="1" stop-color="#38bdf8" />
+    </linearGradient>
+    <clipPath id="editorClip">
+      <rect x="1" y="44" width="520" height="247" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+    .scanner { animation: scanLines 11s ease-in-out infinite; }
+    @keyframes scanLines {
+      0%, 7%   { transform: translateY(0px); }
+      10%, 17% { transform: translateY(20px); }
+      20%, 27% { transform: translateY(40px); }
+      30%, 37% { transform: translateY(60px); }
+      40%, 47% { transform: translateY(80px); }
+      50%, 57% { transform: translateY(100px); }
+      60%, 67% { transform: translateY(120px); }
+      70%, 77% { transform: translateY(140px); }
+      80%, 87% { transform: translateY(160px); }
+      90%, 97% { transform: translateY(180px); }
+      100%     { transform: translateY(0px); }
+    }
+
+    .bar { transform-origin: 0px 0px; animation: growBar 1.5s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    .b1 { animation-delay: 0.15s; }
+    .b2 { animation-delay: 0.3s; }
+    .b3 { animation-delay: 0.45s; }
+    .b4 { animation-delay: 0.6s; }
+    .b5 { animation-delay: 0.75s; }
+    .b6 { animation-delay: 0.9s; }
+
+    .dot-live { animation: livePulse 2.4s ease-in-out infinite; }
+    @keyframes livePulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .scanner { display: none !important; }
+    }
+  ]]></style>
+
+  <!-- Window frame -->
+  <rect x="0.75" y="0.75" width="898.5" height="310.5" rx="14" fill="url(#winBg)" stroke="#2b261d" stroke-width="1.5" />
+  <path d="M1 15 A14 14 0 0 1 15 1 H885 A14 14 0 0 1 899 15 V43 H1 Z" fill="#191712" />
+
+  <circle cx="23" cy="22" r="5.5" fill="#f87171" />
+  <circle cx="41" cy="22" r="5.5" fill="#fbbf24" />
+  <circle cx="59" cy="22" r="5.5" fill="#34d399" />
+
+  <rect x="322" y="8" width="172" height="35" rx="8" fill="#0e0d0b" />
+  <circle cx="338" cy="25" r="3" fill="#fbbf24" />
+  <text x="348" y="29.5" class="mono" font-size="12" fill="#d6d3d1">sohan.config.js</text>
+  <text x="878" y="29" text-anchor="end" class="mono" font-size="11.5" fill="#8a8175">node v22 · utf-8</text>
+
+  <line x1="1" y1="43" x2="899" y2="43" stroke="#2b261d" />
+  <line x1="522" y1="43" x2="522" y2="291" stroke="#2b261d" />
+
+  <!-- Left: code editor -->
+  <g clip-path="url(#editorClip)">
+    <rect class="scanner" x="14" y="55" width="494" height="20" rx="4" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.25" />
+  </g>
+
+  <text x="22" y="70" class="mono" font-size="11" fill="#6b6560">1</text>
+  <text x="50" y="70" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#c084fc">const</tspan><tspan fill="#e7e5e4"> sohan = {</tspan></text>
+
+  <text x="22" y="90" class="mono" font-size="11" fill="#6b6560">2</text>
+  <text x="50" y="90" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  role</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#fcd34d">"Senior Full Stack Developer"</tspan><tspan fill="#a8a29e">,</tspan></text>
+
+  <text x="22" y="110" class="mono" font-size="11" fill="#6b6560">3</text>
+  <text x="50" y="110" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  company</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#fcd34d">"Being Sevak"</tspan><tspan fill="#a8a29e">,</tspan></text>
+
+  <text x="22" y="130" class="mono" font-size="11" fill="#6b6560">4</text>
+  <text x="50" y="130" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  base</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#fcd34d">"Mumbai, India (IST)"</tspan><tspan fill="#a8a29e">,</tspan></text>
+
+  <text x="22" y="150" class="mono" font-size="11" fill="#6b6560">5</text>
+  <text x="50" y="150" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  experience</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#fcd34d">"3+ years in production"</tspan><tspan fill="#a8a29e">,</tspan></text>
+
+  <text x="22" y="170" class="mono" font-size="11" fill="#6b6560">6</text>
+  <text x="50" y="170" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  web</tspan><tspan fill="#a8a29e">: [</tspan><tspan fill="#fcd34d">"React"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"Next.js"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"Node"</tspan><tspan fill="#a8a29e">],</tspan></text>
+
+  <text x="22" y="190" class="mono" font-size="11" fill="#6b6560">7</text>
+  <text x="50" y="190" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  mobile</tspan><tspan fill="#a8a29e">: [</tspan><tspan fill="#fcd34d">"Flutter"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"Dart"</tspan><tspan fill="#a8a29e">],</tspan></text>
+
+  <text x="22" y="210" class="mono" font-size="11" fill="#6b6560">8</text>
+  <text x="50" y="210" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  cloud</tspan><tspan fill="#a8a29e">: [</tspan><tspan fill="#fcd34d">"AWS EC2"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"S3"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"Supabase"</tspan><tspan fill="#a8a29e">],</tspan></text>
+
+  <text x="22" y="230" class="mono" font-size="11" fill="#6b6560">9</text>
+  <text x="50" y="230" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  automation</tspan><tspan fill="#a8a29e">: [</tspan><tspan fill="#fcd34d">"WhatsApp API"</tspan><tspan fill="#a8a29e">, </tspan><tspan fill="#fcd34d">"XLSX"</tspan><tspan fill="#a8a29e">],</tspan></text>
+
+  <text x="22" y="250" class="mono" font-size="11" fill="#6b6560">10</text>
+  <text x="50" y="250" class="mono" font-size="13.5" xml:space="preserve"><tspan fill="#7dd3fc">  openTo</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#fcd34d">"full stack &amp; mobile"</tspan><tspan fill="#a8a29e"> </tspan><tspan fill="#86efac">// let's talk!</tspan></text>
+
+  <text x="22" y="270" class="mono" font-size="11" fill="#6b6560">11</text>
+  <text x="50" y="270" class="mono" font-size="13.5" fill="#a8a29e">};</text>
+
+  <!-- Right: core stack bars -->
+  <text x="546" y="68" class="mono" font-size="11.5" font-weight="600" letter-spacing="1" fill="#fbbf24">// CORE STACK</text>
+
+  <text x="546" y="94" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">React / Next.js</text>
+  <text x="876" y="94" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">core</text>
+  <rect x="546" y="101" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,101)"><rect class="bar b1" x="0" y="0" width="313" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <text x="546" y="128" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">Node.js / Express</text>
+  <text x="876" y="128" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">daily</text>
+  <rect x="546" y="135" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,135)"><rect class="bar b2" x="0" y="0" width="305" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <text x="546" y="162" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">JavaScript / TypeScript</text>
+  <text x="876" y="162" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">core</text>
+  <rect x="546" y="169" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,169)"><rect class="bar b3" x="0" y="0" width="311" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <text x="546" y="196" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">MongoDB / PostgreSQL</text>
+  <text x="876" y="196" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">SQL + NoSQL</text>
+  <rect x="546" y="203" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,203)"><rect class="bar b4" x="0" y="0" width="290" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <text x="546" y="230" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">Flutter / Dart</text>
+  <text x="876" y="230" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">mobile</text>
+  <rect x="546" y="237" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,237)"><rect class="bar b5" x="0" y="0" width="278" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <text x="546" y="264" class="sans" font-size="13" font-weight="600" fill="#e7e5e4">AWS / CI &amp; APIs</text>
+  <text x="876" y="264" text-anchor="end" class="mono" font-size="11" fill="#b8b0a2">deploy</text>
+  <rect x="546" y="271" width="330" height="7" rx="3.5" fill="#25221c" />
+  <g transform="translate(546,271)"><rect class="bar b6" x="0" y="0" width="274" height="7" rx="3.5" fill="url(#barGrad)" /></g>
+
+  <!-- Status strip -->
+  <path d="M1 291 H899 V297 A14 14 0 0 1 885 311 H15 A14 14 0 0 1 1 297 Z" fill="#fbbf24" fill-opacity="0.06" />
+  <line x1="1" y1="291" x2="899" y2="291" stroke="#2b261d" />
+  <circle class="dot-live" cx="24" cy="301.5" r="3.5" fill="#34d399" />
+  <text x="34" y="305.5" class="mono" font-size="10" fill="#b8b0a2">Ready to build</text>
+  <text x="878" y="305.5" text-anchor="end" class="mono" font-size="10" fill="#8a8175">main*  ·  utf-8  ·  javascript</text>
+</svg>

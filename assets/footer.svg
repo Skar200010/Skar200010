@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Thanks for visiting — let's build something great.">
+  <title>Footer Wave</title>
+  <defs>
+    <linearGradient id="waveA" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.55" />
+      <stop offset="0.5" stop-color="#fbbf24" stop-opacity="0.3" />
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0.22" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="900" height="110" rx="14" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    .w1 { animation: waveMove 16s linear infinite; }
+    .w2 { animation: waveMove 24s linear infinite reverse; }
+    @keyframes waveMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(-900px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .w1, .w2 { animation: none !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="900" height="110" fill="#0e0d0b" />
+    <g class="w2">
+      <path d="M0 74 Q225 48 450 74 T900 74 T1800 74 T2700 74 V110 H0 Z" fill="url(#waveB)" />
+    </g>
+    <g class="w1">
+      <path d="M0 82 Q225 104 450 82 T900 82 T1800 82 T2700 82 V110 H0 Z" fill="url(#waveA)" />
+    </g>
+
+    <text x="450" y="46" text-anchor="middle" class="mono" font-size="16" font-weight="600" fill="#f7f3eb">// thanks for stopping by — let's build something great</text>
+    <text x="450" y="68" text-anchor="middle" class="mono" font-size="11.5" fill="#a8a29e">Mumbai · IST · English / Hindi / Marathi</text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="108.5" rx="14" fill="none" stroke="#2b261d" stroke-width="1.5" />
+</svg>
