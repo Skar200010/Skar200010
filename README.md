@@ -8,7 +8,7 @@
 </div>
 
 <div align="center">
-  <a href="https://techportfolio-liart.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-f59e0b?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://sohan-tech.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-f59e0b?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
   <a href="https://github.com/Skar200010"><img src="https://img.shields.io/badge/GitHub-Skar200010-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:khedekarsohan10@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
@@ -91,7 +91,7 @@ I'm **Sohan Khedekar**, a **Full Stack Developer** based in **Mumbai, India** wi
   <tr>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/Skar200010/TechPortfolio">TechPortfolio</a></h3>
-      <p><a href="https://techportfolio-liart.vercel.app"><strong>🔗 Live Demo</strong></a></p>
+      <p><a href="https://sohan-tech.vercel.app"><strong>🔗 Live Demo</strong></a></p>
       <p>Interactive room portfolio — pull the hanging cord to switch the lights on/off, with project doodles and a live Mumbai (IST) wall clock.</p>
       <p><code>React</code> <code>Vite</code> <code>GSAP</code></p>
     </td>
@@ -164,7 +164,7 @@ I'm **Sohan Khedekar**, a **Full Stack Developer** based in **Mumbai, India** wi
 <p align="center">
   Open to <strong>Full Stack</strong> and <strong>Mobile</strong> roles, freelance builds, and interesting collaborations.<br />
   📫 Email me at <a href="mailto:khedekarsohan10@gmail.com">khedekarsohan10@gmail.com</a><br />
-  🌐 See my work at <a href="https://techportfolio-liart.vercel.app">techportfolio-liart.vercel.app</a>
+  🌐 See my work at <a href="https://sohan-tech.vercel.app">sohan-tech.vercel.app</a>
 </p>
 
 <p align="center">
